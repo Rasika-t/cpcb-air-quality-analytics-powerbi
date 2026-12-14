@@ -69,7 +69,7 @@ Users navigate across the three pages—**National Overview**, **Pollutant Analy
 
 ### Page 1: National Overview
 
-![National Overview Dashboard](mp%201.png)
+![National Overview Dashboard](main%20project%20images/mp%201.png)
 
 * **KPI Cards:** `Active Monitoring Stations`, `Cities in Scope`, `States / UTs Covered`, `Top Dominant Pollutant`
 * **Visuals & Slicers:**
@@ -82,7 +82,7 @@ Users navigate across the three pages—**National Overview**, **Pollutant Analy
 
 ### Page 2: Pollutant Analysis
 
-![Pollutant Analysis Dashboard](mp%202.png)
+![Pollutant Analysis Dashboard](main%20project%20images/mp%202.png)
 
 * **KPI Cards:** `Average PM2.5`, `Average PM10`, `Dominant Pollutant Share`, `Pollutants Tracked`
 * **Visuals & Slicers:**
@@ -95,7 +95,7 @@ Users navigate across the three pages—**National Overview**, **Pollutant Analy
 
 ### Page 3: State & City Deep Dive
 
-![State and City Deep Dive Dashboard](mp3.png)
+![State and City Deep Dive Dashboard](main%20project%20images/mp%203.png)
 
 * **KPI Cards:** `Selected State / City Stations`, `Station Max PM2.5`, `Station Max PM10`, `Top Dominant Pollutant`
 * **Visuals & Slicers:**
